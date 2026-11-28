@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects · Connor Ruffalo</title>
-  <meta name="description" content="What Connor Ruffalo has built: a CRM enrichment engine on the Anthropic API, a zero-error HubSpot migration, a 1,400-slide deck system, CAPCASE, and more.">
+  <meta name="description" content="Projects by Connor Ruffalo, including Flight Search, apps for Meta Ray-Ban Display, the UCI Rocket Project media program, and go-to-market tools for Alonsera.">
   <link rel="canonical" href="https://thisconnor.github.io/projects/">
   <meta name="theme-color" content="#FAFBFC">
   <meta property="og:type" content="website">
@@ -40,7 +40,7 @@
     <section class="page-head">
       <div class="container">
         <h1 class="display page-title" data-enter="split">Projects</h1>
-        <p class="page-lede" data-enter>Films for a rocket team, AI systems for a consultancy, speaker posts for an entrepreneurship club, and a TikTok Shop brand of my own.</p>
+        <p class="page-lede" data-enter>Films for a rocket team, AI systems for a consultancy, speaker posts for an entrepreneurship club, and a TikTok Shop brand of my own. My <a class="project-link" href="#personal-projects">personal projects</a> include flight search and apps for smart glasses.</p>
       </div>
     </section>
 
@@ -53,11 +53,11 @@
       </div>
       <div class="container">
         <p class="label label--ondark" data-reveal>Campus leadership</p>
-        <h2 class="display band-title" data-reveal>38 engineers, one collegiate altitude record attempt&nbsp;<span class="nb">--</span>&nbsp;and the story told around it.</h2>
+        <h2 class="display band-title" data-reveal>38 engineers, one collegiate altitude record attempt, and the story told around it.</h2>
       </div>
     </section>
 
-    <section class="proj-section">
+    <section class="proj-section" id="uci-rocket-project">
       <div class="container">
         <article class="card card--wide" data-reveal>
           <div class="card-head">
@@ -123,18 +123,11 @@
         <article class="feature-card" data-reveal>
           <p class="label">Flagship &middot; Alonsera</p>
           <h2 class="display feature-title">AI CRM enrichment engine</h2>
-          <p class="feature-lede">Alonsera’s contact base was a manual, ungoverned scramble. I built the infrastructure that made a ~13K-record CRM clean, segmentable, and repeatable, with zero data loss.</p>
-          <div class="feature-stats">
-            <div class="feature-stat"><b>14,900+</b><span>contacts processed at peak</span></div>
-            <div class="feature-stat"><b>3,700 &rarr; 3,558</b><span>raw rows deduped into clean records</span></div>
-            <div class="feature-stat"><b>100%</b><span>person-region accuracy on an n=100 QA pass</span></div>
-            <div class="feature-stat"><b>4</b><span>sources merged into one schema</span></div>
-          </div>
+          <p class="feature-lede">Preparing an outreach audience used to mean reconciling spreadsheets by hand. I built a tool to match duplicates, classify prospects by industry, and flag uncertain matches for review before updating HubSpot.</p>
           <ul>
-            <li><strong>A single-page HTML/JS app on the Anthropic API.</strong> Drag-and-drop CSV in and out, progress bar, pause/resume, and a confidence + reasoning column on every row</li>
-            <li><strong>Deterministic-first logic.</strong> Domain and title decide region and industry before any lookup; low-confidence rows get tagged, never guessed</li>
-            <li><strong>A dedup pipeline in Python/pandas.</strong> Union schema with source tags, union-find matching on email, LinkedIn, and name-company, conservative resolution with a full log</li>
-            <li><strong>A safe HubSpot round-trip.</strong> Update-only, matched on record ID, batched, preserving engagement history and owners</li>
+            <li><strong>Campaign preparation.</strong> The team can upload a research spreadsheet and get back records organized for outreach.</li>
+            <li><strong>Quality review.</strong> I built in a review step so a teammate can see why a match was flagged and decide what to keep.</li>
+            <li><strong>CRM updates.</strong> I designed the HubSpot import to preserve who owns each account and the history of the relationship.</li>
           </ul>
           <div class="chip-row">
             <span class="chip">Anthropic API</span>
@@ -147,7 +140,7 @@
       </div>
     </section>
 
-    <section class="proj-section">
+    <section class="proj-section" id="manifest">
       <div class="container">
         <p class="label" data-reveal>Design + social &middot; Manifest</p>
         <article class="card card--wide" data-reveal>
@@ -160,7 +153,7 @@
             </div>
             <h3 class="card-title">Manifest at UCI: the speaker posts</h3>
           </div>
-          <p class="card-body">Project manager for UCI’s entrepreneurship community: 36 handpicked founders bridging STEM and business across UCI, UCLA, and USC, with speaker events reaching 500+ students. I designed and animated the posts below that announced our speakers.</p>
+          <p class="card-body">I managed 10 events for Manifest, UCI’s entrepreneurship community, reaching more than 500 students across the series. I designed and animated these posts to introduce our speakers.</p>
           <div class="post-grid">
             <figure>
               <video muted loop playsinline preload="metadata" controls data-autoplay poster="/img/manifest-post-morhaime-poster.jpg" width="720" height="720" aria-label="Animated event post for Blizzard founder Michael Morhaime">
@@ -178,26 +171,29 @@
               <video muted loop playsinline preload="metadata" controls data-autoplay poster="/img/manifest-post-stoecker-poster.jpg" width="720" height="720" aria-label="Animated event post for Alteryx founder Dean Stoecker">
                 <source src="/img/manifest-post-stoecker.mp4" type="video/mp4">
               </video>
-              <figcaption class="post-caption">Dean Stoecker &middot; Alteryx</figcaption>
+              <figcaption class="post-caption">Dean Stoecker &middot; Alteryx &middot; 100+ attendees</figcaption>
             </figure>
           </div>
           <div class="card-figs">
             <div class="card-fig"><b>1,400%</b><span>online follower growth</span></div>
-            <div class="card-fig"><b>500+</b><span>students reached per event</span></div>
+            <div class="card-fig"><b>500+</b><span>students reached across 10 events</span></div>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="proj-section">
+    <section class="proj-section" id="capcase">
       <div class="container">
         <p class="label" data-reveal>Venture</p>
         <article class="card" data-reveal>
-          <div class="logo-tile capcase-logo">
-            <picture>
-              <source srcset="/img/logo-capcase.webp" type="image/webp">
-              <img src="/img/logo-capcase.png" alt="CAPCASE logo" width="318" height="320" loading="lazy">
-            </picture>
+          <div class="card-head">
+            <div class="logo-tile">
+              <picture>
+                <source srcset="/img/logo-capcase.webp" type="image/webp">
+                <img src="/img/logo-capcase.png" alt="CAPCASE logo" width="318" height="320" loading="lazy">
+              </picture>
+            </div>
+            <h3 class="card-title">CAPCASE on TikTok Shop</h3>
           </div>
           <p class="card-body">E-ink iPhone cases, sold exclusively on TikTok Shop. As founder, I ran the operation: physical inventory with no dropshipping, direct supplier sourcing, 3PL fulfillment, and white-label branding, scaling margins without raising prices.</p>
           <div class="post-grid post-grid--duo">
@@ -230,21 +226,13 @@
         <div class="card-grid" data-reveal-group>
           <article class="card" data-reveal-item>
             <span class="card-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.75" width="6" height="5"/><path d="M12 7.75v3.75M12 11.5H5.5v4.75M12 11.5h6.5v4.75"/><rect x="2.5" y="16.25" width="6" height="5"/><rect x="15.5" y="16.25" width="6" height="5"/></svg></span>
-            <h3 class="card-title">Taxonomy + zero-error migration</h3>
-            <p class="card-body">Designed the 10-primary, 30-secondary industry taxonomy from scratch; it’s now the HubSpot standard. Then I led the migration of legacy fields into four new sector fields, validating label-to-value matching and QA’ing parent mismatches before commit.</p>
-            <div class="card-figs">
-              <div class="card-fig"><b>12,965</b><span>rows imported</span></div>
-              <div class="card-fig"><b>0</b><span>errors</span></div>
-            </div>
+            <h3 class="card-title">Industry taxonomy and CRM migration</h3>
+            <p class="card-body">I designed the industry categories we use in HubSpot. I mapped the old fields to the new categories, checked ambiguous matches, and led the migration.</p>
           </article>
           <article class="card" data-reveal-item>
             <span class="card-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5v-8M9 20.5v-15M14.5 20.5v-6M20 20.5V9.5M2 20.5h20.5"/></svg></span>
             <h3 class="card-title">Segmentation + pipeline dashboards</h3>
             <p class="card-body">Built the seniority tiers and region/industry segmentation leadership reads from, plus several HubSpot dashboards, built with Claude, that made the pipeline visible by month, stage, solution, industry, and source.</p>
-            <div class="card-figs">
-              <div class="card-fig"><b>$8M+</b><span>pipeline instrumented</span></div>
-              <div class="card-fig"><b>74%</b><span>of hot/warm leads at VP+</span></div>
-            </div>
           </article>
           <article class="card" data-reveal-item>
             <span class="card-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7.5" y="3" width="13.5" height="9.5" rx="1"/><rect x="3" y="11.5" width="13.5" height="9.5" rx="1"/></svg></span>
@@ -266,11 +254,34 @@
           <article class="card" data-reveal-item>
             <span class="card-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="15.5" height="11.5" rx="1"/><path d="m2.5 6.5 7.25 5 7.25-5"/><path d="M15.5 19.5H22m0 0-2.5-2.5M22 19.5 19.5 22"/></svg></span>
             <h3 class="card-title">Outbound email operation</h3>
-            <p class="card-body">Run Brevo campaigns to segmented audiences (~360 C-suite banking contacts and CES 2026 tech leaders) with branded HTML cold emails, title-segmented subject lines, and a multi-touch funnel. I own the operation end to end: pulls, QA, sends, routing.</p>
-            <div class="card-figs">
-              <div class="card-fig"><b>~360</b><span>C-suite banking audience</span></div>
-              <div class="card-fig"><b>2</b><span>flagship campaign tracks</span></div>
-            </div>
+            <p class="card-body">I run outbound campaigns from audience selection through follow-up. I tailor the message to each audience, build and test the emails in Brevo, and route replies to the right person.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="proj-section" id="personal-projects" aria-labelledby="personal-projects-title">
+      <div class="container">
+        <h2 class="label project-group-title" id="personal-projects-title" data-reveal>Personal projects</h2>
+        <div class="project-pair" data-reveal-group>
+          <article class="card" data-reveal-item>
+            <figure class="project-photo">
+              <a href="/img/flight-search.webp" target="_blank" rel="noopener" aria-label="Enlarge the Flight Search sample fare board">
+                <img src="/img/flight-search.webp" alt="Flight Search showing a route globe above a split-flap board comparing flights to Las Vegas" width="1240" height="820" loading="lazy">
+              </a>
+              <figcaption class="post-caption">Sample fares for a trip to Las Vegas</figcaption>
+            </figure>
+            <h3 class="card-title">Flight Search</h3>
+            <p class="card-body">A cheap fare can cost more once you add a bag or drive to a different airport. I built Flight Search to compare the full trip cost on a split-flap departures board. I can change my dates or baggage and rerank the options, or replay a saved search at its original prices.</p>
+          </article>
+          <article class="card" data-reveal-item>
+            <figure class="project-photo">
+              <img src="/img/beckman-orchestra.webp" alt="A camera and interview lights set up in the Beckman High School orchestra room for the video series" width="800" height="600" loading="lazy">
+              <figcaption class="post-caption">Filming in the Beckman orchestra room, 2022</figcaption>
+            </figure>
+            <h3 class="card-title">Beckman Orchestra Digitalization</h3>
+            <p class="card-body">For my Eagle Scout project, I led a small team that put our high school orchestra’s instructional materials online. Student feedback shaped the four videos I wrote, filmed, and edited.</p>
+            <a class="project-link project-source" href="https://www.beckmanorchestra.com/" target="_blank" rel="noopener">Beckman Orchestra website</a>
           </article>
         </div>
       </div>
@@ -278,41 +289,23 @@
 
     <section class="proj-section">
       <div class="container">
-        <p class="label" data-reveal>Finance + operations</p>
-        <article class="card card--wide" data-reveal>
-          <div class="card-head">
-            <div class="logo-tile">
-              <picture>
-                <source srcset="/img/logo-alpfa.webp" type="image/webp">
-                <img src="/img/logo-alpfa.png" alt="ALPFA at UCI logo" width="388" height="320" loading="lazy">
-              </picture>
-            </div>
-            <h3 class="card-title">ALPFA: CFO / VP Finance</h3>
-          </div>
-          <p class="card-body">When the budget was cut from $5K to $3,500, I reallocated it and still sent roughly twenty students to convention, double the goal of ten. Several came back with internships.</p>
-          <div class="card-figs">
-            <div class="card-fig"><b>~20</b><span>students sent (goal: 10)</span></div>
-            <div class="card-fig"><b>2x</b><span>the target, on 70% of the budget</span></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="proj-section">
-      <div class="container">
-        <p class="label" data-reveal>Smaller builds</p>
+        <h2 class="label" data-reveal>Smaller builds</h2>
         <div data-reveal>
           <div class="build-row">
-            <p class="build-name">Icon library</p>
-            <p class="build-desc">Consulting-grade icon system in the Alonsera brand: grid, stroke, and color standards plus category templates, shipped as a branded .pptx.</p>
+            <h3 class="build-name"><a href="https://github.com/thisconnor/sleeptracker-" target="_blank" rel="noopener"><img class="build-app-icon" src="/img/sleep-check-in.webp" width="44" height="44" alt="" loading="lazy"><span class="project-link">Sleep Check-in</span></a></h3>
+            <p class="build-desc">An Apple Health companion that turns a sleep log into a daily view of sleep debt, energy patterns, and bedtime.</p>
           </div>
           <div class="build-row">
-            <p class="build-name">Interactive product mockup</p>
-            <p class="build-desc">LinkedIn content strategy backed by an interactive mockup deployed to Firebase with Node and the Firebase CLI.</p>
+            <h3 class="build-name"><a href="https://thisconnor.github.io/mrbd/apps/violin/" target="_blank" rel="noopener"><svg class="build-app-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 15h32M8 24h32M8 33h32" opacity=".5"/><path d="M29 10v23l-1 3"/><ellipse cx="23" cy="36" rx="6" ry="4" transform="rotate(-20 23 36)" fill="currentColor" stroke="none"/><path d="M29 10l10 6v9"/></svg><span class="project-link">Violin</span></a></h3>
+            <p class="build-desc">A sheet-music reader for Meta Ray-Ban Display. I can follow the tempo or turn the pages myself while practicing violin.</p>
           </div>
           <div class="build-row">
-            <p class="build-name">Python PPTX pipeline</p>
-            <p class="build-desc">PowerPoint automation that unpacks a deck, edits the XML, and rebuilds it. Used to produce two flagship internal decks.</p>
+            <h3 class="build-name"><a href="https://thisconnor.github.io/mrbd/apps/blackjack/" target="_blank" rel="noopener"><svg class="build-app-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="11" width="22" height="31" rx="4"/><path d="M19 11V7a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v23a4 4 0 0 1-4 4h-4M15 32l5-13 5 13m-8-4h6"/></svg><span class="project-link">Blackjack HUD</span></a></h3>
+            <p class="build-desc">A blackjack trainer for the glasses. Play with virtual chips and turn on a coach that explains what to do with each hand.</p>
+          </div>
+          <div class="build-row">
+            <h3 class="build-name"><a href="https://thisconnor.github.io/mrbd/apps/drive-hud/" target="_blank" rel="noopener"><svg class="build-app-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8.5 31a16 16 0 1 1 31 0"/><path d="M24 31l8.5-11"/><circle cx="24" cy="31" r="2.6"/></svg><span class="project-link">Drive HUD</span></a></h3>
+            <p class="build-desc">A driving display for the glasses that shows current speed, posted limits, and the next turn on a route.</p>
           </div>
         </div>
       </div>

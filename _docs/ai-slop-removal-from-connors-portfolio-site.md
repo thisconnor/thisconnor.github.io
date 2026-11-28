@@ -8,9 +8,9 @@ writing guidance in `petergyang/no-ai-slop`.
 
 Do not change these without Connor’s approval:
 
-- The Home hero copy, including its two intentional `--` separators.
+- The Home hero copy, including the line about building ventures since 16.
 - The Projects desert banner: “38 engineers, one collegiate altitude record
-  attempt -- and the story told around it.”
+  attempt, and the story told around it.”
 - Page entrance, scroll reveals, pinned hero and photo parallax, looping scroll
   hint, multi-effect hovers, and hover lifts.
 - The hero photo’s corner brackets.
@@ -43,12 +43,13 @@ case or length, navigation structure, Home layout, footer concept, hero spacing,
 the global spacing scale, accent usage in protected moments, or documentation
 architecture.
 
-## Release checks
+## Checks before pushing
 
 - Confirm zero console errors and no horizontal overflow at 375, 768, and
   1440px on all four pages.
-- Confirm visible `--` appears only in the protected Home hero and Projects
-  desert banner.
+- Check visible copy for em dashes and double hyphens. Keep en dashes in ranges.
+- Open the project links and images from the local preview. Check Alonsera
+  copy for contact counts, audience breakdowns, and internal pipeline figures.
 - Confirm Projects exposes five keyboard-accessible video pause buttons and
   Home exposes one keyboard-accessible logo-scroll pause button.
 - Confirm animations run normally and reduced-motion mode is static.
